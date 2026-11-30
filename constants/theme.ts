@@ -1,0 +1,28 @@
+export const THEME = {
+  colors: {
+    primary: '#e63946',
+    primaryDark: '#c1121f',
+    primaryGlow: 'rgba(230, 57, 70, 0.25)',
+    bgBase: '#0d0d0d',
+    bgSurface: '#141416',
+    bgCard: 'rgba(255, 255, 255, 0.04)',
+    bgCardSolid: '#1a1a1e',
+    bgHover: 'rgba(255, 255, 255, 0.08)',
+    border: 'rgba(255, 255, 255, 0.08)',
+    textMain: '#f0f0f0',
+    textMuted: '#8a8a9a',
+    textDark: '#3a3a3a',
+    success: '#2dc653',
+    successBg: 'rgba(45, 198, 83, 0.15)',
+    warning: '#f4a261',
+    warningBg: 'rgba(244, 162, 97, 0.15)',
+    danger: '#e63946',
+    dangerBg: 'rgba(230, 57, 70, 0.15)',
+  },
+  radius: {
+    sm: 6,
+    md: 12,
+    lg: 16,
+    pill: 999,
+  },
+};

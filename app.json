@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "BarberPro Mobile",
+    "slug": "barberpro-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "barberpro",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0d0d0d"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Permita acesso à câmera para ler QR Codes de check-in dos clientes.",
+        "NSLocationWhenInUseUsageDescription": "Precisamos da sua localização para calcular a rota até a barbearia.",
+        "NSFaceIDUsageDescription": "Use a biometria facial para login rápido e seguro no BarberPro."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0d0d0d"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "USE_BIOMETRIC",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permita acesso à câmera para escanear QR Codes de agendamentos."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Permita acesso à sua localização para saber a distância da barbearia."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Permita biometria para login ágil no BarberPro."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#e63946"
+        }
+      ]
+    ]
+  }
+}
